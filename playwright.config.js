@@ -16,7 +16,7 @@ module.exports = defineConfig({
 
     use: {
 
-        headless: false,
+        headless: true,
 
         screenshot: 'only-on-failure',
 
