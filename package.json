@@ -1,0 +1,32 @@
+{
+  "name": "playwrightpombddframework",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "cucumber-js",
+    "playwright": "playwright test",
+    "headed": "playwright test --headed",
+    "login": "playwright test tests/login.spec.js",
+    "home": "playwright test tests/home.spec.js",
+    "header": "playwright test tests/header.spec.js",
+    "popular": "playwright test tests/popular.spec.js",
+    "movie": "playwright test tests/movieDetails.spec.js",
+    "search": "playwright test tests/search.spec.js",
+    "accounts": "playwright test tests/accounts.spec.js",
+    "report": "playwright show-report",
+    "smoke": "playwright test --grep @smoke",
+    "regression": "playwright test --grep @regression"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@azure/identity": "^4.14.1",
+    "@azure/playwright": "^1.1.6",
+    "@playwright/test": "^1.65.1"
+  },
+  "dependencies": {
+    "@cucumber/cucumber": "^13.3.0"
+  }
+}
